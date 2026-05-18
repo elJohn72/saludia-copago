@@ -1,0 +1,32 @@
+{
+  "cardiologia": {
+    "documentos": ["Cédula", "Carnet del plan", "Electrocardiograma previo (si tiene)"],
+    "consejos": ["Evite esfuerzo físico hasta ser evaluado", "Lleve listado de medicamentos actuales"],
+    "costo_consulta_ref": 120
+  },
+  "traumatologia": {
+    "documentos": ["Cédula", "Carnet del plan", "Radiografías previas (si aplica)"],
+    "consejos": ["Aplique hielo local si hay inflamación", "Evite cargar peso sobre la zona afectada"],
+    "costo_consulta_ref": 95
+  },
+  "neurologia": {
+    "documentos": ["Cédula", "Carnet del plan", "Historial de migrañas o estudios previos"],
+    "consejos": ["Registre frecuencia e intensidad del dolor", "Evite pantallas prolongadas antes de la cita"],
+    "costo_consulta_ref": 110
+  },
+  "ginecologia": {
+    "documentos": ["Cédula", "Carnet del plan", "Últimos exámenes ginecológicos"],
+    "consejos": ["Anote fecha de última menstruación", "Prepare preguntas sobre su ciclo o síntomas"],
+    "costo_consulta_ref": 85
+  },
+  "pediatria": {
+    "documentos": ["Cédula del tutor", "Carnet del plan del niño", "Carnet de vacunas"],
+    "consejos": ["Lleve registro de fiebre y medicamentos administrados", "Describa cambios en apetito o sueño"],
+    "costo_consulta_ref": 75
+  },
+  "medicina_general": {
+    "documentos": ["Cédula", "Carnet del plan"],
+    "consejos": ["Hidratación adecuada", "Monitoree temperatura cada 4 horas si hay fiebre"],
+    "costo_consulta_ref": 60
+  }
+}

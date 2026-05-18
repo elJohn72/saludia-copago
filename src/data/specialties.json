@@ -1,0 +1,26 @@
+{
+  "cardiologia": {
+    "nombre": "Cardiología",
+    "keywords": ["pecho", "corazon", "corazón", "palpitacion", "palpitación", "presion", "presión", "infarto", "arritmia"]
+  },
+  "traumatologia": {
+    "nombre": "Traumatología",
+    "keywords": ["rodilla", "hueso", "fractura", "tobillo", "espalda", "columna", "musculo", "músculo", "articulacion", "articulación", "caidas", "caída", "golpe", "luxacion", "luxación", "caminar"]
+  },
+  "neurologia": {
+    "nombre": "Neurología",
+    "keywords": ["cabeza", "migraña", "migrana", "mareo", "convulsion", "convulsión", "adormecimiento", "vertigo", "vértigo", "temblor"]
+  },
+  "ginecologia": {
+    "nombre": "Ginecología",
+    "keywords": ["embarazo", "menstruacion", "menstruación", "ovario", "utero", "útero", "ginecolog", "parto", "ciclo"]
+  },
+  "pediatria": {
+    "nombre": "Pediatría",
+    "keywords": ["bebe", "bebé", "niño", "nino", "infantil", "hijo", "hija", "escolar", "recien nacido", "recién nacido"]
+  },
+  "medicina_general": {
+    "nombre": "Medicina General",
+    "keywords": ["fiebre", "gripe", "resfriado", "tos", "fatiga", "cansancio", "dolor general", "malestar"]
+  }
+}

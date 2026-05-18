@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hosp_metropolitano",
+    "nombre": "Hospital Metropolitano",
+    "ciudad": "Quito",
+    "lat": -0.1807,
+    "lon": -78.4678,
+    "factor_tarifa": 0.9,
+    "calificacion": 4.8,
+    "tiempo_espera_h": 2,
+    "distancia_km": 3.2,
+    "especialidades": ["cardiologia", "traumatologia", "pediatria", "ginecologia", "neurologia", "medicina_general"]
+  },
+  {
+    "id": "hosp_valle",
+    "nombre": "Hospital del Valle",
+    "ciudad": "Guayaquil",
+    "lat": -2.1894,
+    "lon": -79.8890,
+    "factor_tarifa": 1.15,
+    "calificacion": 4.6,
+    "tiempo_espera_h": 3,
+    "distancia_km": 8.5,
+    "especialidades": ["cardiologia", "traumatologia", "pediatria", "ginecologia", "medicina_general"]
+  },
+  {
+    "id": "hosp_santa_ines",
+    "nombre": "Clínica Santa Inés",
+    "ciudad": "Quito",
+    "lat": -0.2050,
+    "lon": -78.4908,
+    "factor_tarifa": 1.08,
+    "calificacion": 4.7,
+    "tiempo_espera_h": 1.5,
+    "distancia_km": 5.1,
+    "especialidades": ["cardiologia", "traumatologia", "ginecologia", "neurologia", "medicina_general"]
+  },
+  {
+    "id": "hosp_verde",
+    "nombre": "Hospital Verde Vida",
+    "ciudad": "Cuenca",
+    "lat": -2.9001,
+    "lon": -79.0059,
+    "factor_tarifa": 0.95,
+    "calificacion": 4.5,
+    "tiempo_espera_h": 1,
+    "distancia_km": 4.0,
+    "especialidades": ["traumatologia", "pediatria", "medicina_general", "ginecologia"]
+  },
+  {
+    "id": "hosp_andes",
+    "nombre": "Centro Médico Los Andes",
+    "ciudad": "Ambato",
+    "lat": -1.2491,
+    "lon": -78.6168,
+    "factor_tarifa": 1.05,
+    "calificacion": 4.4,
+    "tiempo_espera_h": 2.5,
+    "distancia_km": 6.3,
+    "especialidades": ["cardiologia", "traumatologia", "neurologia", "medicina_general"]
+  },
+  {
+    "id": "hosp_pacifico",
+    "nombre": "Hospital del Pacífico",
+    "ciudad": "Manta",
+    "lat": -0.9677,
+    "lon": -80.7089,
+    "factor_tarifa": 1.12,
+    "calificacion": 4.3,
+    "tiempo_espera_h": 2,
+    "distancia_km": 12.0,
+    "especialidades": ["traumatologia", "pediatria", "ginecologia", "medicina_general"]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "plan_basico": {
+    "nombre": "Plan Básico",
+    "copago_ambulatorio": 40,
+    "copago_emergencia": 80,
+    "copago_hospitalizacion": 500,
+    "cobertura_porcentaje": 70,
+    "deducible_anual": 350,
+    "deducible_consumido": 120
+  },
+  "plan_plus": {
+    "nombre": "Plan Plus",
+    "copago_ambulatorio": 30,
+    "copago_emergencia": 60,
+    "copago_hospitalizacion": 350,
+    "cobertura_porcentaje": 80,
+    "deducible_anual": 250,
+    "deducible_consumido": 90
+  },
+  "plan_oro": {
+    "nombre": "Plan Oro",
+    "copago_ambulatorio": 25,
+    "copago_emergencia": 50,
+    "copago_hospitalizacion": 250,
+    "cobertura_porcentaje": 90,
+    "deducible_anual": 200,
+    "deducible_consumido": 80
+  }
+}
